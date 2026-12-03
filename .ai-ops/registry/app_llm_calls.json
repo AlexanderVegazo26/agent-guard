@@ -1,0 +1,58 @@
+{
+ "providers": [],
+ "sites": [
+  {
+   "api": "api.anthropic.com",
+   "caching": false,
+   "call_type": "chat",
+   "file": "packages/decision/src/anthropicDecision.ts",
+   "id": "AI-001",
+   "in_loop": false,
+   "line": 30,
+   "model": "variable/unknown",
+   "provider": "http:api.anthropic.com",
+   "purpose": "inferred: unknown",
+   "retries_timeouts": false,
+   "streaming": false,
+   "structured_output": false,
+   "temperature": null
+  },
+  {
+   "api": "api.anthropic.com",
+   "caching": false,
+   "call_type": "chat",
+   "file": "packages/decision/src/anthropicEscalation.ts",
+   "id": "AI-002",
+   "in_loop": false,
+   "line": 24,
+   "model": "variable/unknown",
+   "provider": "http:api.anthropic.com",
+   "purpose": "inferred: unknown",
+   "retries_timeouts": false,
+   "streaming": false,
+   "structured_output": false,
+   "temperature": null
+  },
+  {
+   "api": "api.anthropic.com",
+   "caching": false,
+   "call_type": "chat",
+   "file": "packages/decision/src/anthropicFixProposer.ts",
+   "id": "AI-003",
+   "in_loop": false,
+   "line": 17,
+   "model": "variable/unknown",
+   "provider": "http:api.anthropic.com",
+   "purpose": "inferred: unknown",
+   "retries_timeouts": false,
+   "streaming": false,
+   "structured_output": false,
+   "temperature": null
+  }
+ ],
+ "static_hints": [
+  "AI-001 `packages/decision/src/anthropicDecision.ts:30` no prompt caching seen → check for a large static prefix",
+  "AI-002 `packages/decision/src/anthropicEscalation.ts:24` no prompt caching seen → check for a large static prefix",
+  "AI-003 `packages/decision/src/anthropicFixProposer.ts:17` no prompt caching seen → check for a large static prefix"
+ ]
+}
