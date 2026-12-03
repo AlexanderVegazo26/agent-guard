@@ -4,7 +4,7 @@
  "exploration": {
   "hot_files": [],
   "hot_greps": [],
-  "sessions": 1,
+  "sessions": 3,
   "top_files": []
  },
  "known_bad_candidates": [],
@@ -16,6 +16,14 @@
    "sessions": 1,
    "sig": "bash:awk <STR> <PATH.md> && git -C <PATH> fetch -q origin && git -C <PATH> worktree add <PATH>… 2>&1 && tail <N>",
    "tool_output_tokens_est": 12620
+  },
+  {
+   "bytes": 14164,
+   "calls": 1,
+   "median_bytes": 14164,
+   "sessions": 1,
+   "sig": "bash:sed -n 1,300p <PATH.py> && grep -n <STR> <PATH.py> && head <N>",
+   "tool_output_tokens_est": 3541
   },
   {
    "bytes": 14060,
@@ -74,20 +82,12 @@
    "tool_output_tokens_est": 1316
   },
   {
-   "bytes": 3773,
+   "bytes": 4587,
    "calls": 1,
-   "median_bytes": 3773,
+   "median_bytes": 4587,
    "sessions": 1,
-   "sig": "bash:docker ps --format <STR> && grep -E <STR> && sort && cat <PATH.sh> && head <N> && pgrep -af <STR> && head",
-   "tool_output_tokens_est": 943
-  },
-  {
-   "bytes": 3168,
-   "calls": 3,
-   "median_bytes": 1056,
-   "sessions": 1,
-   "sig": "subagent:general",
-   "tool_output_tokens_est": 792
+   "sig": "bash:git pull --ff-only 2>&1 && tail <N> && echo <STR> && ls -la && echo <STR> && ls -la <PATH>… && echo <STR> && grep -A20 <STR> <PATH.json>… && head <N> && echo <STR> && head <N> <PATH.md>…",
+   "tool_output_tokens_est": 1146
   }
  ]
 }
