@@ -1,0 +1,93 @@
+{
+ "compact_wrapper_candidates": [],
+ "conventions": [],
+ "exploration": {
+  "hot_files": [],
+  "hot_greps": [],
+  "sessions": 3,
+  "top_files": []
+ },
+ "known_bad_candidates": [],
+ "output_bloat": [
+  {
+   "bytes": 50483,
+   "calls": 1,
+   "median_bytes": 50483,
+   "sessions": 1,
+   "sig": "bash:awk <STR> <PATH.md> && git -C <PATH> fetch -q origin && git -C <PATH> worktree add <PATH>… 2>&1 && tail <N>",
+   "tool_output_tokens_est": 12620
+  },
+  {
+   "bytes": 14164,
+   "calls": 1,
+   "median_bytes": 14164,
+   "sessions": 1,
+   "sig": "bash:sed -n 1,300p <PATH.py> && grep -n <STR> <PATH.py> && head <N>",
+   "tool_output_tokens_est": 3541
+  },
+  {
+   "bytes": 14060,
+   "calls": 1,
+   "median_bytes": 14060,
+   "sessions": 1,
+   "sig": "bash:R=<V> W=<V> git -C $R fetch -q origin && git -C $R worktree add $W <PATH> 2>&1 && tail <N> && cd $W && ls && grep -rn -i playwright <PATH.json> && ls *lock* && awk <STR> <PATH.md>",
+   "tool_output_tokens_est": 3515
+  },
+  {
+   "bytes": 13659,
+   "calls": 1,
+   "median_bytes": 13659,
+   "sessions": 1,
+   "sig": "bash:F=<V> grep -n -iE <STR> $F && cut -c1-600 && head <N> && tail <N> $F",
+   "tool_output_tokens_est": 3414
+  },
+  {
+   "bytes": 13149,
+   "calls": 1,
+   "median_bytes": 13149,
+   "sessions": 1,
+   "sig": "bash:npm view playwright time --json && grep -E <STR> && gh api <PATH> --jq .body && head <N>",
+   "tool_output_tokens_est": 3287
+  },
+  {
+   "bytes": 8056,
+   "calls": 1,
+   "median_bytes": 8056,
+   "sessions": 1,
+   "sig": "bash:F=<V> grep -n -iE <STR> $F && cut -c1-900 && head && cat <PATH.sh>… && head <N> && ls <PATH>",
+   "tool_output_tokens_est": 2014
+  },
+  {
+   "bytes": 7650,
+   "calls": 1,
+   "median_bytes": 7650,
+   "sessions": 1,
+   "sig": "bash:gh release view v1.65.0 -R <PATH> --json body -q .body && head <N>",
+   "tool_output_tokens_est": 1912
+  },
+  {
+   "bytes": 5957,
+   "calls": 1,
+   "median_bytes": 5957,
+   "sessions": 1,
+   "sig": "bash:S=<V> WT=<V> for f in e2e integ suite && do sed <STR> <PATH.sh> > <PATH.sh> && chmod +x <PATH.sh> && done && grep -n <STR> <PATH.sh> && cat <PATH.sh> && head <N> && grep -n -B2 -A12 <STR> <PATH.yml> && sed -n 1,60p",
+   "tool_output_tokens_est": 1489
+  },
+  {
+   "bytes": 5264,
+   "calls": 1,
+   "median_bytes": 5264,
+   "sessions": 1,
+   "sig": "bash:W=<V> git -C <PATH> fetch -q origin && git -C <PATH> worktree add $W <PATH> 2>&1 && tail <N> && cd $W && git log --oneline <N> && grep -rn <STR> --include=*.json --include=*.yml --include=*.md --include=*.ts --include=*.mjs -I . <PATH> && grep -v node_modules && grep -v package-lock && grep -iv <PATH> && head <N> && cat .nvmrc <PATH> && node -v",
+   "tool_output_tokens_est": 1316
+  },
+  {
+   "bytes": 4587,
+   "calls": 1,
+   "median_bytes": 4587,
+   "sessions": 1,
+   "sig": "bash:git pull --ff-only 2>&1 && tail <N> && echo <STR> && ls -la && echo <STR> && ls -la <PATH>… && echo <STR> && grep -A20 <STR> <PATH.json>… && head <N> && echo <STR> && head <N> <PATH.md>…",
+   "tool_output_tokens_est": 1146
+  }
+ ]
+}
